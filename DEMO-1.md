@@ -15,7 +15,7 @@ Welcome to the Dp-197-Kony wiki!
    * If we have triangles with similar names, like 'ABC' and 'CAB', we need to consider them different.
    * If the sides of a triangle do not pass the triangle existence test, we need return instruction for use with Error about incorrect object fields, we can output the wrong triangle data.
 ### 4.Palindrome
-   > * If we get a number with the value 0, we return an empty line/instruction for use with Error about incorrect arguments.
+   * If we get a number with the value 0, we return instruction for use with Error about incorrect arguments.
    * If we get a number with a value less than 0, we handle the negative number and count palindrome.
    * If we get not only 1 palindrome, we need to return the longest palindrome.
 ### 5.Lucky tickets
